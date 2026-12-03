@@ -7,7 +7,7 @@ import scala.scalajs.js.annotation.JSImport
 
 import scalajs.js
 
-@JSImport("@atlaskit/pragmatic-drag-and-drop/element/adapter", JSImport.Namespace)
+@JSImport("@atlaskit/pragmatic-drag-and-drop/adapter/element-adapter", JSImport.Namespace)
 @js.native
 object ElementAdapterRaw extends js.Object:
   def draggable[S, T](args:             DraggableArgs[S, T]): js.Function0[Unit]  = js.native

@@ -6,20 +6,14 @@ package lucuma.react.pragmaticdnd.facade
 import scalajs.js
 
 @js.native
-trait CommonEvents[Payload] extends js.Object {
+trait CommonEvents[Payload, PreviewPayload] extends js.Object {
 
   /**
    * Drag is about to start. Make changes you want to see in the drag preview
    *
    * _Drag previews are not generated for external drag sources (eg files)_
    */
-  var onGenerateDragPreview: js.Function1[Payload, Unit] // & js.Object {
-  // /**
-  //  * Allows you to use the native `setDragImage` function if you want Although, we recommend using
-  //  * alternative techniques (see element adapter docs)
-  //  */
-  // var nativeSetDragImage: js.UndefOr[js.Function2[HTMLElement, Double, Double, Unit]]
-  // }
+  var onGenerateDragPreview: js.Function1[PreviewPayload, Unit]
 
   /**
    * A drag operation has started. You can make changes to the DOM and those changes won't be

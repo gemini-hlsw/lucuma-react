@@ -17,7 +17,8 @@ final case class DropTarget[S, T](
   canDrop:               js.UndefOr[DropTargetGetFeedbackArgs[S] => OptionalCallbackTo[Boolean]] = js.undefined,
   getIsSticky:           js.UndefOr[DropTargetGetFeedbackArgs[S] => OptionalCallbackTo[Boolean]] =
     js.undefined,
-  onGenerateDragPreview: js.UndefOr[DropTargetEventPayload[S, T] => Callback] = js.undefined,
+  onGenerateDragPreview: js.UndefOr[DropTargetGenerateDragPreviewPayload[S, T] => Callback] =
+    js.undefined,
   onDragStart:           js.UndefOr[DropTargetEventPayload[S, T] => Callback] = js.undefined,
   onDrag:                js.UndefOr[DropTargetEventPayload[S, T] => Callback] = js.undefined,
   onDropTargetChange:    js.UndefOr[DropTargetEventPayload[S, T] => Callback] = js.undefined,

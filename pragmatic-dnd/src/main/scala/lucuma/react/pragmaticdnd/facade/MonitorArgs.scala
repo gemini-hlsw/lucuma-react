@@ -8,14 +8,15 @@ import japgolly.scalajs.react.callback.*
 import scalajs.js
 
 @js.native
-trait MonitorArgs[S, T] extends CommonEvents[BaseEventPayload[S, T]] {
+trait MonitorArgs[S, T]
+    extends CommonEvents[BaseEventPayload[S, T], GenerateDragPreviewPayload[S, T]] {
   var canMonitor: js.UndefOr[js.Function1[MonitorGetFeedbackArgs[S, T], Boolean]]
 }
 
 object MonitorArgs {
   def apply[S, T](
     canMonitor:            js.UndefOr[MonitorGetFeedbackArgs[S, T] => Boolean] = js.undefined,
-    onGenerateDragPreview: js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
+    onGenerateDragPreview: js.UndefOr[GenerateDragPreviewPayload[S, T] => Callback] = js.undefined,
     onDragStart:           js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
     onDrag:                js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
     onDropTargetChange:    js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,

@@ -34,13 +34,22 @@ object AttachClosestEdgeArgs:
     p
 
 @js.native
-@JSImport("@atlaskit/pragmatic-drag-and-drop-hitbox/closest-edge", JSImport.Namespace)
-object ClosestEdgeRaw extends js.Object:
+@JSImport(
+  "@atlaskit/pragmatic-drag-and-drop-hitbox/closest-edge/attach-closest-edge",
+  JSImport.Namespace
+)
+object AttachClosestEdgeRaw extends js.Object:
   def attachClosestEdge[T](
     data: Data[T],
     args: AttachClosestEdgeArgs
   ): Data[T] = js.native
 
+@js.native
+@JSImport(
+  "@atlaskit/pragmatic-drag-and-drop-hitbox/closest-edge/extract-closest-edge",
+  JSImport.Namespace
+)
+object ExtractClosestEdgeRaw extends js.Object:
   def extractClosestEdge[T](data: Data[T]): Edge | Null = js.native
 
 opaque type Operation = String
