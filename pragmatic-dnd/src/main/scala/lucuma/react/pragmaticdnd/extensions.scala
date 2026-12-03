@@ -62,7 +62,7 @@ extension (tag: TagOf[HTMLElement])
 
 extension [S, T](payload: GenerateDragPreviewPayload[S, T])
   /** The native `setDragImage`, absent when the browser does not provide it. */
-  def nativeSetDragImage: Option[NativeSetDragImage] =
+  def nativeSetDragImage: Option[SetDragImageFn] =
     Option(payload.nativeSetDragImageRaw)
 
 extension [D](data: Data[D])

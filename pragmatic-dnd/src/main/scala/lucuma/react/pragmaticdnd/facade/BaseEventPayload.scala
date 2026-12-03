@@ -11,7 +11,7 @@ import scalajs.js.annotation.JSName
 /**
  * The native `DataTransfer.setDragImage`: image element, x offset and y offset.
  */
-type NativeSetDragImage = js.Function3[Element, Double, Double, Unit]
+type SetDragImageFn = js.Function3[Element, Double, Double, Unit]
 
 /**
  * The common data that is provided to all events.
@@ -56,5 +56,5 @@ trait GenerateDragPreviewPayload[S, T] extends BaseEventPayload[S, T] {
    * `nativeSetDragImage` extension for an `Option`.
    */
   @JSName("nativeSetDragImage")
-  var nativeSetDragImageRaw: NativeSetDragImage | Null
+  var nativeSetDragImageRaw: SetDragImageFn | Null
 }
