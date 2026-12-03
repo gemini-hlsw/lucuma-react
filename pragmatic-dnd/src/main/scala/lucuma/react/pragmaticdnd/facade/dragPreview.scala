@@ -35,13 +35,13 @@ type RenderFn = js.Function1[RenderArgs, js.Function0[Unit]]
 @js.native
 trait SetCustomNativeDragPreviewArgs extends js.Object:
   var render: RenderFn
-  var nativeSetDragImage: NativeSetDragImage
+  var nativeSetDragImage: SetDragImageFn
   var getOffset: js.UndefOr[GetOffsetFn]
 
 object SetCustomNativeDragPreviewArgs:
   def apply(
     render:             RenderFn,
-    nativeSetDragImage: NativeSetDragImage,
+    nativeSetDragImage: SetDragImageFn,
     getOffset:          js.UndefOr[GetOffsetFn] = js.undefined
   ): SetCustomNativeDragPreviewArgs =
     val p = (new js.Object).asInstanceOf[SetCustomNativeDragPreviewArgs]
@@ -76,10 +76,10 @@ object PreserveOffsetOnSourceArgs:
 
 @js.native
 trait DisableNativeDragPreviewArgs extends js.Object:
-  var nativeSetDragImage: NativeSetDragImage
+  var nativeSetDragImage: SetDragImageFn
 
 object DisableNativeDragPreviewArgs:
-  def apply(nativeSetDragImage: NativeSetDragImage): DisableNativeDragPreviewArgs =
+  def apply(nativeSetDragImage: SetDragImageFn): DisableNativeDragPreviewArgs =
     val p = (new js.Object).asInstanceOf[DisableNativeDragPreviewArgs]
     p.nativeSetDragImage = nativeSetDragImage
     p
