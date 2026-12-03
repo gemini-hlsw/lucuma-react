@@ -9,7 +9,8 @@ import org.scalajs.dom.HTMLElement
 import scalajs.js
 
 @js.native
-trait DraggableArgs[S, T] extends CommonEvents[BaseEventPayload[S, T]] {
+trait DraggableArgs[S, T]
+    extends CommonEvents[BaseEventPayload[S, T], GenerateDragPreviewPayload[S, T]] {
 
   /**
    * The `HTMLElement` that you want to attach draggable behaviour to. `element` is our unique _key_
@@ -41,7 +42,7 @@ object DraggableArgs {
     dragHandle:            js.UndefOr[HTMLElement] = js.undefined,
     canDrag:               js.UndefOr[DraggableGetFeedbackArgs => Boolean] = js.undefined,
     getInitialData:        js.UndefOr[DraggableGetFeedbackArgs => Data[S]] = js.undefined,
-    onGenerateDragPreview: js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
+    onGenerateDragPreview: js.UndefOr[GenerateDragPreviewPayload[S, T] => Callback] = js.undefined,
     onDragStart:           js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
     onDrag:                js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
     onDropTargetChange:    js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,

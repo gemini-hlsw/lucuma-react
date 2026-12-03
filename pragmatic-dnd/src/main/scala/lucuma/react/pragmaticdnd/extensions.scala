@@ -16,7 +16,7 @@ extension (tag: TagOf[HTMLElement])
   def draggable[S, T](
     canDrag:               js.UndefOr[DraggableGetFeedbackArgs => Boolean] = js.undefined,
     getInitialData:        js.UndefOr[DraggableGetFeedbackArgs => Data[S]] = js.undefined,
-    onGenerateDragPreview: js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
+    onGenerateDragPreview: js.UndefOr[GenerateDragPreviewPayload[S, T] => Callback] = js.undefined,
     onDragStart:           js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
     onDrag:                js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
     onDropTargetChange:    js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
@@ -37,7 +37,8 @@ extension (tag: TagOf[HTMLElement])
     getData:               js.UndefOr[DropTargetGetFeedbackArgs[S] => Data[T]] = js.undefined,
     canDrop:               js.UndefOr[DropTargetGetFeedbackArgs[S] => Boolean] = js.undefined,
     getIsSticky:           js.UndefOr[DropTargetGetFeedbackArgs[S] => Boolean] = js.undefined,
-    onGenerateDragPreview: js.UndefOr[DropTargetEventPayload[S, T] => Callback] = js.undefined,
+    onGenerateDragPreview: js.UndefOr[DropTargetGenerateDragPreviewPayload[S, T] => Callback] =
+      js.undefined,
     onDragStart:           js.UndefOr[DropTargetEventPayload[S, T] => Callback] = js.undefined,
     onDrag:                js.UndefOr[DropTargetEventPayload[S, T] => Callback] = js.undefined,
     onDropTargetChange:    js.UndefOr[DropTargetEventPayload[S, T] => Callback] = js.undefined,
@@ -59,15 +60,23 @@ extension (tag: TagOf[HTMLElement])
       onDragLeave
     )
 
+extension [S, T](payload: GenerateDragPreviewPayload[S, T])
+  /** The native `setDragImage`, absent when the browser does not provide it. */
+  def nativeSetDragImage: Option[NativeSetDragImage] =
+    Option(payload.nativeSetDragImageRaw)
+
 extension [D](data: Data[D])
   def attachClosestEdge(element: Element, input: Input, allowedEdges: List[Edge]): Data[D] =
-    ClosestEdgeRaw.attachClosestEdge(data, AttachClosestEdgeArgs(element, input, allowedEdges))
+    AttachClosestEdgeRaw.attachClosestEdge(
+      data,
+      AttachClosestEdgeArgs(element, input, allowedEdges)
+    )
 
   def attachClosestEdge[S](args: DropTargetGetFeedbackArgs[S], allowedEdges: List[Edge]): Data[D] =
     attachClosestEdge(args.element, args.input, allowedEdges)
 
   def extractClosestEdge: Option[Edge] =
-    Option(ClosestEdgeRaw.extractClosestEdge(data))
+    Option(ExtractClosestEdgeRaw.extractClosestEdge(data))
 
   def attachInstruction(
     operations: Operations,

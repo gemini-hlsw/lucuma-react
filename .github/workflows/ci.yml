@@ -32,7 +32,7 @@ jobs:
         os: [ubuntu-22.04]
         scala: [3]
         java: [temurin@25]
-        project: [rootCore, rootGridLayout, rootDraggable, rootFloatingui, rootTanstackTable, rootHighcharts, rootDatepicker, rootBeautifulDnd, rootPragmaticDnd, rootFontAwesome, rootHotkeys, rootResizable, rootPrimeReact, circularProgressbar, markdown]
+        project: [rootCore, rootGridLayout, rootDraggable, rootFloatingui, rootTanstackTable, rootHighcharts, rootDatepicker, rootPragmaticDnd, rootFontAwesome, rootHotkeys, rootResizable, rootPrimeReact, circularProgressbar, markdown]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 60
     steps:
@@ -103,11 +103,11 @@ jobs:
 
       - name: Make target directories
         if: github.event_name != 'pull_request' && (startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/main')
-        run: mkdir -p floatingui/target test/target circular-progressbar/target prime-react/target highcharts/target tanstack-table/target resize-detector/target resizable/target font-awesome/target hotkeys-hooks/target pragmatic-dnd/target grid-layout/target datepicker/target common/target draggable/target beautiful-dnd/target markdown/target project/target
+        run: mkdir -p floatingui/target test/target circular-progressbar/target prime-react/target highcharts/target tanstack-table/target resize-detector/target resizable/target font-awesome/target hotkeys-hooks/target pragmatic-dnd/target grid-layout/target datepicker/target common/target draggable/target markdown/target project/target
 
       - name: Compress target directories
         if: github.event_name != 'pull_request' && (startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/main')
-        run: tar cf targets.tar floatingui/target test/target circular-progressbar/target prime-react/target highcharts/target tanstack-table/target resize-detector/target resizable/target font-awesome/target hotkeys-hooks/target pragmatic-dnd/target grid-layout/target datepicker/target common/target draggable/target beautiful-dnd/target markdown/target project/target
+        run: tar cf targets.tar floatingui/target test/target circular-progressbar/target prime-react/target highcharts/target tanstack-table/target resize-detector/target resizable/target font-awesome/target hotkeys-hooks/target pragmatic-dnd/target grid-layout/target datepicker/target common/target draggable/target markdown/target project/target
 
       - name: Upload target directories
         if: github.event_name != 'pull_request' && (startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/main')
@@ -224,16 +224,6 @@ jobs:
           name: target-${{ matrix.os }}-${{ matrix.java }}-3-rootDatepicker
 
       - name: Inflate target directories (3, rootDatepicker)
-        run: |
-          tar xf targets.tar
-          rm targets.tar
-
-      - name: Download target directories (3, rootBeautifulDnd)
-        uses: actions/download-artifact@v6
-        with:
-          name: target-${{ matrix.os }}-${{ matrix.java }}-3-rootBeautifulDnd
-
-      - name: Inflate target directories (3, rootBeautifulDnd)
         run: |
           tar xf targets.tar
           rm targets.tar
@@ -376,7 +366,7 @@ jobs:
       - name: Submit Dependencies
         uses: scalacenter/sbt-dependency-submission@v2
         with:
-          modules-ignore: rootdraggable_3 rootbeautifuldnd_3 rootgridlayout_3 roothighcharts_3 pragmaticdnddemo_sjs1_3 root_3 gridlayoutdemo_sjs1_3 fontawesomedemo_sjs1_3 rootcore_3 primereactdemo_sjs1_3 rootprimereact_3 hotkeysdemo_sjs1_3 resizabledemo_sjs1_3 highchartsdemo_sjs1_3 datepickerdemo_sjs1_3 rootfontawesome_3 resizedetectordemo_sjs1_3 tanstacktabledemo_sjs1_3 rootfloatingui_3 roottanstacktable_3 rootdatepicker_3 roothotkeys_3 rootpragmaticdnd_3 beautifuldnddemo_sjs1_3 rootresizable_3
+          modules-ignore: rootdraggable_3 rootgridlayout_3 roothighcharts_3 pragmaticdnddemo_sjs1_3 root_3 gridlayoutdemo_sjs1_3 fontawesomedemo_sjs1_3 rootcore_3 primereactdemo_sjs1_3 rootprimereact_3 hotkeysdemo_sjs1_3 resizabledemo_sjs1_3 highchartsdemo_sjs1_3 datepickerdemo_sjs1_3 rootfontawesome_3 resizedetectordemo_sjs1_3 tanstacktabledemo_sjs1_3 rootfloatingui_3 roottanstacktable_3 rootdatepicker_3 roothotkeys_3 rootpragmaticdnd_3 rootresizable_3
           configs-ignore: test scala-tool scala-doc-tool test-internal
 
   validate-steward:

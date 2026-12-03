@@ -7,6 +7,9 @@ import scalajs.js
 
 type DropTargetEventPayload[S, T] = BaseEventPayload[S, T] & DropTargetLocalizedData[T]
 
+type DropTargetGenerateDragPreviewPayload[S, T] =
+  GenerateDragPreviewPayload[S, T] & DropTargetLocalizedData[T]
+
 object DropTargetEventPayload:
   def apply[S, T](
     location: DragLocationHistory[T],
@@ -20,7 +23,8 @@ object DropTargetEventPayload:
     p
 
 @js.native
-trait DropTargetEvents[S, T] extends CommonEvents[DropTargetEventPayload[S, T]] {
+trait DropTargetEvents[S, T]
+    extends CommonEvents[DropTargetEventPayload[S, T], DropTargetGenerateDragPreviewPayload[S, T]] {
 
   /**
    * Derived from the `onDropTargetChange` event (`onDragEnter` is not it's own event that bubbles)

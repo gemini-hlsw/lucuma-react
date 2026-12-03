@@ -15,6 +15,7 @@ type DragAndDropContext = Option[String]
 object DragAndDropContext:
   val ctx: Context[DragAndDropContext] = React.createContext("DragAndDropContext", none)
 
+// The scope id rides on the user's data, reached by cast so it never shows in public types.
 @js.native
 private[pragmaticdnd] trait ContextData[D] extends Data[D]:
   var context: DragAndDropContext

@@ -16,7 +16,7 @@ def useDraggableWithHandleRefs[S, T](
   canDrag:               js.UndefOr[DraggableGetFeedbackArgs => OptionalCallbackTo[Boolean]] = js.undefined,
   getInitialData:        js.UndefOr[DraggableGetFeedbackArgs => OptionalCallbackTo[Data[S]]] =
     js.undefined,
-  onGenerateDragPreview: js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
+  onGenerateDragPreview: js.UndefOr[GenerateDragPreviewPayload[S, T] => Callback] = js.undefined,
   onDragStart:           js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
   onDrag:                js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
   onDropTargetChange:    js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
@@ -46,7 +46,7 @@ def useDraggableRef[S, T](
   canDrag:               js.UndefOr[DraggableGetFeedbackArgs => OptionalCallbackTo[Boolean]] = js.undefined,
   getInitialData:        js.UndefOr[DraggableGetFeedbackArgs => OptionalCallbackTo[Data[S]]] =
     js.undefined,
-  onGenerateDragPreview: js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
+  onGenerateDragPreview: js.UndefOr[GenerateDragPreviewPayload[S, T] => Callback] = js.undefined,
   onDragStart:           js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
   onDrag:                js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
   onDropTargetChange:    js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
@@ -76,7 +76,8 @@ def useDropTargetRef[S, T](
   canDrop:               js.UndefOr[DropTargetGetFeedbackArgs[S] => OptionalCallbackTo[Boolean]] = js.undefined,
   getIsSticky:           js.UndefOr[DropTargetGetFeedbackArgs[S] => OptionalCallbackTo[Boolean]] =
     js.undefined,
-  onGenerateDragPreview: js.UndefOr[DropTargetEventPayload[S, T] => Callback] = js.undefined,
+  onGenerateDragPreview: js.UndefOr[DropTargetGenerateDragPreviewPayload[S, T] => Callback] =
+    js.undefined,
   onDragStart:           js.UndefOr[DropTargetEventPayload[S, T] => Callback] = js.undefined,
   onDrag:                js.UndefOr[DropTargetEventPayload[S, T] => Callback] = js.undefined,
   onDropTargetChange:    js.UndefOr[DropTargetEventPayload[S, T] => Callback] = js.undefined,
@@ -114,12 +115,14 @@ def useDraggableDropTargetWithHandleRefs[S, T](
   getData:                         js.UndefOr[DropTargetGetFeedbackArgs[S] => OptionalCallbackTo[Data[T]]] = js.undefined,
   getIsSticky:                     js.UndefOr[DropTargetGetFeedbackArgs[S] => OptionalCallbackTo[Boolean]] =
     js.undefined,
-  onDraggableGenerateDragPreview:  js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
+  onDraggableGenerateDragPreview:  js.UndefOr[GenerateDragPreviewPayload[S, T] => Callback] =
+    js.undefined,
   onDraggableDragStart:            js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
   onDraggableDrag:                 js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
   onDraggableDropTargetChange:     js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
   onDraggableDrop:                 js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
-  onDropTargetGenerateDragPreview: js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
+  onDropTargetGenerateDragPreview: js.UndefOr[GenerateDragPreviewPayload[S, T] => Callback] =
+    js.undefined,
   onDropTargetDragStart:           js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
   onDropTargetDrag:                js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
   onDropTargetDropTargetChange:    js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
@@ -172,12 +175,14 @@ def useDraggableDropTargetRef[S, T](
   getData:                         js.UndefOr[DropTargetGetFeedbackArgs[S] => OptionalCallbackTo[Data[T]]] = js.undefined,
   getIsSticky:                     js.UndefOr[DropTargetGetFeedbackArgs[S] => OptionalCallbackTo[Boolean]] =
     js.undefined,
-  onDraggableGenerateDragPreview:  js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
+  onDraggableGenerateDragPreview:  js.UndefOr[GenerateDragPreviewPayload[S, T] => Callback] =
+    js.undefined,
   onDraggableDragStart:            js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
   onDraggableDrag:                 js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
   onDraggableDropTargetChange:     js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
   onDraggableDrop:                 js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
-  onDropTargetGenerateDragPreview: js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
+  onDropTargetGenerateDragPreview: js.UndefOr[GenerateDragPreviewPayload[S, T] => Callback] =
+    js.undefined,
   onDropTargetDragStart:           js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
   onDropTargetDrag:                js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
   onDropTargetDropTargetChange:    js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
@@ -228,7 +233,7 @@ def useDraggableDropTargetRef[S, T](
 def useDragAndDropMonitor[S, T](
   canMonitor:            js.UndefOr[MonitorGetFeedbackArgs[S, T] => OptionalCallbackTo[Boolean]] =
     js.undefined,
-  onGenerateDragPreview: js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
+  onGenerateDragPreview: js.UndefOr[GenerateDragPreviewPayload[S, T] => Callback] = js.undefined,
   onDragStart:           js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
   onDrag:                js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
   onDropTargetChange:    js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
@@ -247,7 +252,7 @@ def useDragAndDropMonitor[S, T](
 def useDragAndDropContext[S, T](
   canMonitor:            js.UndefOr[MonitorGetFeedbackArgs[S, T] => OptionalCallbackTo[Boolean]] =
     js.undefined,
-  onGenerateDragPreview: js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
+  onGenerateDragPreview: js.UndefOr[GenerateDragPreviewPayload[S, T] => Callback] = js.undefined,
   onDragStart:           js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
   onDrag:                js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
   onDropTargetChange:    js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
@@ -265,33 +270,49 @@ def useDragAndDropContext[S, T](
                  )
   yield DragAndDropContext.ctx.provide(contextId.some)
 
+/**
+ * @param dragOverUpdates
+ *   With `OnDrag` (default) `dragOver` is refreshed on every pointer move; `OnDropTargetChange`
+ *   only refreshes it when the drop targets change.
+ */
 def useDragAndDropScope[S, T](
   canMonitor:            js.UndefOr[MonitorGetFeedbackArgs[S, T] => OptionalCallbackTo[Boolean]] =
     js.undefined,
-  onGenerateDragPreview: js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
+  onGenerateDragPreview: js.UndefOr[GenerateDragPreviewPayload[S, T] => Callback] = js.undefined,
   onDragStart:           js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
   onDrag:                js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
   onDropTargetChange:    js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
-  onDrop:                js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined
+  onDrop:                js.UndefOr[BaseEventPayload[S, T] => Callback] = js.undefined,
+  dragOverUpdates:       DragOverUpdates = DragOverUpdates.OnDrag
 ): HookResult[DragAndDropScope[S, T]] =
   for
     dragging <- useState[Option[Data[S]]](none)
     dragOver <- useState[List[DropTargetRecord[T]]](List.empty)
-    provider <- useDragAndDropContext[S, T](
-                  canMonitor,
-                  onGenerateDragPreview,
-                  onDragStart = payload =>
-                    dragging.setState(payload.source.data.some) >>
-                      onDragStart.toOption.foldMap(_(payload)),
-                  onDrag = payload =>
-                    dragOver.setState(payload.location.current.dropTargets.toList) >>
-                      onDrag.toOption.foldMap(_(payload)),
-                  onDropTargetChange,
-                  onDrop = payload =>
-                    dragging.setState(none) >>
-                      dragOver.setState(List.empty) >>
-                      onDrop.toOption.foldMap(_(payload))
-                )
+    provider <- {
+      def setDragOver(payload: BaseEventPayload[S, T]): Callback =
+        dragOver.setState(payload.location.current.dropTargets.toList)
+
+      val onDragOnDrag: Boolean = dragOverUpdates == DragOverUpdates.OnDrag
+
+      useDragAndDropContext[S, T](
+        canMonitor,
+        onGenerateDragPreview,
+        onDragStart = payload =>
+          dragging.setState(payload.source.data.some) >>
+            setDragOver(payload).unless_(onDragOnDrag) >>
+            onDragStart.toOption.foldMap(_(payload)),
+        onDrag = payload =>
+          setDragOver(payload).when_(onDragOnDrag) >>
+            onDrag.toOption.foldMap(_(payload)),
+        onDropTargetChange = payload =>
+          setDragOver(payload).unless_(onDragOnDrag) >>
+            onDropTargetChange.toOption.foldMap(_(payload)),
+        onDrop = payload =>
+          dragging.setState(none) >>
+            dragOver.setState(List.empty) >>
+            onDrop.toOption.foldMap(_(payload))
+      )
+    }
   yield DragAndDropScope[S, T](provider, dragging.value, dragOver.value)
 
 def useAutoScrollRef[S](
