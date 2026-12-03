@@ -20,7 +20,6 @@ pull_request_rules:
   - status-success=Test (ubuntu-22.04, 3, temurin@25, rootTanstackTable)
   - status-success=Test (ubuntu-22.04, 3, temurin@25, rootHighcharts)
   - status-success=Test (ubuntu-22.04, 3, temurin@25, rootDatepicker)
-  - status-success=Test (ubuntu-22.04, 3, temurin@25, rootBeautifulDnd)
   - status-success=Test (ubuntu-22.04, 3, temurin@25, rootPragmaticDnd)
   - status-success=Test (ubuntu-22.04, 3, temurin@25, rootFontAwesome)
   - status-success=Test (ubuntu-22.04, 3, temurin@25, rootHotkeys)
@@ -30,22 +29,6 @@ pull_request_rules:
   - status-success=Test (ubuntu-22.04, 3, temurin@25, markdown)
   actions:
     merge: {}
-- name: Label beautiful-dnd PRs
-  conditions:
-  - files~=^beautiful-dnd/
-  actions:
-    label:
-      add:
-      - beautiful-dnd
-      remove: []
-- name: Label beautiful-dnd-demo PRs
-  conditions:
-  - files~=^beautiful-dnd-demo/
-  actions:
-    label:
-      add:
-      - beautiful-dnd-demo
-      remove: []
 - name: Label circular-progressbar PRs
   conditions:
   - files~=^circular-progressbar/
@@ -230,14 +213,6 @@ pull_request_rules:
       add:
       - resize-detector-demo
       remove: []
-- name: Label rootBeautifulDnd PRs
-  conditions:
-  - files~=^rootBeautifulDnd/
-  actions:
-    label:
-      add:
-      - rootBeautifulDnd
-      remove: []
 - name: Label rootCore PRs
   conditions:
   - files~=^rootCore/
@@ -368,7 +343,6 @@ pull_request_rules:
   - status-success=Test (ubuntu-22.04, 3, temurin@25, rootTanstackTable)
   - status-success=Test (ubuntu-22.04, 3, temurin@25, rootHighcharts)
   - status-success=Test (ubuntu-22.04, 3, temurin@25, rootDatepicker)
-  - status-success=Test (ubuntu-22.04, 3, temurin@25, rootBeautifulDnd)
   - status-success=Test (ubuntu-22.04, 3, temurin@25, rootPragmaticDnd)
   - status-success=Test (ubuntu-22.04, 3, temurin@25, rootFontAwesome)
   - status-success=Test (ubuntu-22.04, 3, temurin@25, rootHotkeys)

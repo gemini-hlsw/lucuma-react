@@ -50,8 +50,7 @@ sbt gridLayoutDemo/viteConfigGenerate
 Multi-module monorepo using a **facade + demo** pattern. Each facade module wraps one JS React
 library (`gridLayout`→react-grid-layout, `tanstackTable`→@tanstack/*, `highcharts`, `primeReact`,
 `markdown`, `datepicker`, `draggable`, `resizable`, `resizeDetector`, `floatingui`, `fontAwesome`,
-`hotkeys`, `circularProgressbar`, `pragmaticDnd`, `clipboard`, `virtuoso`, …). `beautifulDnd` is
-deprecated in favor of `pragmaticDnd`.
+`hotkeys`, `circularProgressbar`, `pragmaticDnd`, `clipboard`, `virtuoso`, …).
 
 Core modules: `common` (shared base types and the `GenericComponent*` machinery), `cats`, and
 `test` (`TestUtils` with `assertRender` / `assertOuterHTML`).

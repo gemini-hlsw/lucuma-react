@@ -144,8 +144,6 @@ lazy val root = project
     highchartsDemo,
     datepicker,
     datepickerDemo,
-    beautifulDnd,
-    beautifulDndDemo,
     pragmaticDnd,
     pragmaticDndDemo,
     resizeDetector,
@@ -175,8 +173,6 @@ lazy val rootHighcharts    =
   project.aggregate(highcharts, highchartsDemo).enablePlugins(NoPublishPlugin)
 lazy val rootDatepicker    =
   project.aggregate(datepicker, datepickerDemo).enablePlugins(NoPublishPlugin)
-lazy val rootBeautifulDnd  =
-  project.aggregate(beautifulDnd, beautifulDndDemo).enablePlugins(NoPublishPlugin)
 lazy val rootPragmaticDnd  =
   project.aggregate(pragmaticDnd, pragmaticDndDemo).enablePlugins(NoPublishPlugin)
 lazy val rootFontAwesome   =
@@ -196,7 +192,6 @@ val projects = List(
   rootTanstackTable,
   rootHighcharts,
   rootDatepicker,
-  rootBeautifulDnd,
   rootPragmaticDnd,
   rootFontAwesome,
   rootHotkeys,
@@ -350,24 +345,6 @@ lazy val datepickerDemo = project
     libraryDependencies ++= Seq(
       "io.github.cquiroz" %%% "scala-java-time" % "2.11.0"
     )
-  )
-
-lazy val beautifulDnd = project
-  .in(file("beautiful-dnd"))
-  .enablePlugins(ScalaJSPlugin)
-  .dependsOn(common)
-  .settings(
-    name := "lucuma-react-beautiful-dnd",
-    facadeSettings
-  )
-
-lazy val beautifulDndDemo = project
-  .in(file("beautiful-dnd-demo"))
-  .enablePlugins(ScalaJSPlugin, NoPublishPlugin)
-  .dependsOn(beautifulDnd)
-  .settings(
-    Compile / scalacOptions += "-language:implicitConversions",
-    demoSettings
   )
 
 lazy val pragmaticDnd = project
