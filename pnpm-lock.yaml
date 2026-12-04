@@ -19,10 +19,10 @@ importers:
         version: 3.0.0
       '@atlaskit/pragmatic-drag-and-drop-react-drop-indicator':
         specifier: 4.3.0
-        version: 4.3.0(react@19.2.7)
+        version: 4.3.0(react@19.3.1)
       '@floating-ui/react':
         specifier: ^0.27.20
-        version: 0.27.20(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+        version: 0.27.20(react-dom@19.2.7(react@19.3.1))(react@19.3.1)
       '@fortawesome/fontawesome-svg-core':
         specifier: ^7.3.1
         version: 7.3.1
@@ -31,16 +31,16 @@ importers:
         version: 7.3.1
       '@react-hook/resize-observer':
         specifier: ^2.0.2
-        version: 2.0.2(react@19.2.7)
+        version: 2.0.2(react@19.3.1)
       '@tanstack/react-store':
         specifier: 0.11.4
-        version: 0.11.4(@types/react@19.2.17)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+        version: 0.11.4(@types/react@19.2.17)(react-dom@19.2.7(react@19.3.1))(react@19.3.1)
       '@tanstack/react-table':
         specifier: 9.3.1
-        version: 9.3.1(@types/react@19.2.17)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+        version: 9.3.1(@types/react@19.2.17)(react-dom@19.2.7(react@19.3.1))(react@19.3.1)
       '@tanstack/react-virtual':
         specifier: v3.14.31
-        version: 3.14.31(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+        version: 3.14.31(react-dom@19.2.7(react@19.3.1))(react@19.3.1)
       '@tanstack/store':
         specifier: 0.11.3
         version: 0.11.3
@@ -70,37 +70,37 @@ importers:
         version: 8.1.0
       primereact:
         specifier: ^11.2.4
-        version: 11.2.4(@primeuix/motion@1.0.0)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+        version: 11.2.4(@primeuix/motion@1.0.0)(react-dom@19.2.7(react@19.3.1))(react@19.3.1)
       react:
-        specifier: ^19.2.7
-        version: 19.2.7
+        specifier: ^19.3.1
+        version: 19.3.1
       react-circular-progressbar:
         specifier: ^2.2.0
-        version: 2.2.0(react@19.2.7)
+        version: 2.2.0(react@19.3.1)
       react-datepicker:
         specifier: ^9.1.0
-        version: 9.1.0(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+        version: 9.1.0(react-dom@19.2.7(react@19.3.1))(react@19.3.1)
       react-dom:
         specifier: ^19.2.7
-        version: 19.2.7(react@19.2.7)
+        version: 19.2.7(react@19.3.1)
       react-draggable:
         specifier: ^4.7.2
-        version: 4.7.2(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+        version: 4.7.2(react-dom@19.2.7(react@19.3.1))(react@19.3.1)
       react-grid-layout:
         specifier: ^2.3.0
-        version: 2.3.0(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+        version: 2.3.0(react-dom@19.2.7(react@19.3.1))(react@19.3.1)
       react-hotkeys-hook:
         specifier: 5.4.0
-        version: 5.4.0(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+        version: 5.4.0(react-dom@19.2.7(react@19.3.1))(react@19.3.1)
       react-markdown:
         specifier: 10.1.0
-        version: 10.1.0(@types/react@19.2.17)(react@19.2.7)
+        version: 10.1.0(@types/react@19.2.17)(react@19.3.1)
       react-resizable:
         specifier: ^4.0.2
-        version: 4.0.2(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+        version: 4.0.2(react-dom@19.2.7(react@19.3.1))(react@19.3.1)
       react-virtuoso:
         specifier: ^4.18.24
-        version: 4.18.24(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+        version: 4.18.24(react-dom@19.2.7(react@19.3.1))(react@19.3.1)
       rehype-katex:
         specifier: ^7.0.1
         version: 7.0.1
@@ -115,7 +115,7 @@ importers:
         version: 1.108.2
       styled-components:
         specifier: ^6.7.0
-        version: 6.7.0(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+        version: 6.7.0(react-dom@19.2.7(react@19.3.1))(react@19.3.1)
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
@@ -1466,8 +1466,8 @@ packages:
       react: '>=16 || >=17 || >= 18 || >= 19'
       react-dom: '>=16 || >=17 || >= 18 || >=19'
 
-  react@19.2.7:
-    resolution: {integrity: sha512-HNe9WslTbXmFK8o8cmwgAeJFSBvt1bPdHCVKtaaV+WlAN36mpT4hcRpwbf3fY56ar2oIXzsBpOAiIRHAdY0OlQ==}
+  react@19.3.1:
+    resolution: {integrity: sha512-QNhWdt7nrgVWWQG58QuGsAR3jv3Hbe4mb4vz7w2csnHavciZJgda1CPNaldF6eVxv90ud3jUXpKlHL69gO38yw==}
     engines: {node: '>=0.10.0'}
 
   readdirp@5.1.1:
@@ -1737,21 +1737,21 @@ snapshots:
 
   '@asamuzakjp/nwsapi@2.3.9': {}
 
-  '@atlaskit/atlassian-context@2.0.0(react@19.2.7)':
+  '@atlaskit/atlassian-context@2.0.0(react@19.3.1)':
     dependencies:
       '@babel/runtime': 7.29.7
-      react: 19.2.7
+      react: 19.3.1
 
-  '@atlaskit/ds-lib@9.0.0(react@19.2.7)':
+  '@atlaskit/ds-lib@9.0.0(react@19.3.1)':
     dependencies:
       '@babel/runtime': 7.29.7
       bind-event-listener: 3.0.0
-      react: 19.2.7
+      react: 19.3.1
       tiny-invariant: 1.3.3
 
-  '@atlaskit/feature-gate-js-client@8.0.2(react@19.2.7)':
+  '@atlaskit/feature-gate-js-client@8.0.2(react@19.3.1)':
     dependencies:
-      '@atlaskit/atlassian-context': 2.0.0(react@19.2.7)
+      '@atlaskit/atlassian-context': 2.0.0(react@19.3.1)
       '@atlaskit/flag-client': 1.2.2
       '@babel/runtime': 7.29.7
       '@statsig/client-core': 3.30.2
@@ -1765,9 +1765,9 @@ snapshots:
       '@babel/runtime': 7.29.7
       hash-wasm: 4.13.0
 
-  '@atlaskit/platform-feature-flags@2.2.2(react@19.2.7)':
+  '@atlaskit/platform-feature-flags@2.2.2(react@19.3.1)':
     dependencies:
-      '@atlaskit/feature-gate-js-client': 8.0.2(react@19.2.7)
+      '@atlaskit/feature-gate-js-client': 8.0.2(react@19.3.1)
       '@babel/runtime': 7.29.7
     transitivePeerDependencies:
       - react
@@ -1782,15 +1782,15 @@ snapshots:
       '@atlaskit/pragmatic-drag-and-drop': 4.0.0
       '@babel/runtime': 7.29.7
 
-  '@atlaskit/pragmatic-drag-and-drop-react-drop-indicator@4.3.0(react@19.2.7)':
+  '@atlaskit/pragmatic-drag-and-drop-react-drop-indicator@4.3.0(react@19.3.1)':
     dependencies:
       '@atlaskit/pragmatic-drag-and-drop': 4.0.0
       '@atlaskit/pragmatic-drag-and-drop-hitbox': 3.0.0
-      '@atlaskit/react-compiler-gating': 0.2.7(react@19.2.7)
-      '@atlaskit/tokens': 20.15.0(react@19.2.7)
+      '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
+      '@atlaskit/tokens': 20.15.0(react@19.3.1)
       '@babel/runtime': 7.29.7
-      '@compiled/react': 1.0.2(react@19.2.7)
-      react: 19.2.7
+      '@compiled/react': 1.0.2(react@19.3.1)
+      react: 19.3.1
     transitivePeerDependencies:
       - supports-color
 
@@ -1800,23 +1800,23 @@ snapshots:
       bind-event-listener: 3.0.0
       raf-schd: 4.0.3
 
-  '@atlaskit/react-compiler-gating@0.2.7(react@19.2.7)':
+  '@atlaskit/react-compiler-gating@0.2.7(react@19.3.1)':
     dependencies:
-      '@atlaskit/feature-gate-js-client': 8.0.2(react@19.2.7)
+      '@atlaskit/feature-gate-js-client': 8.0.2(react@19.3.1)
       '@babel/runtime': 7.29.7
     transitivePeerDependencies:
       - react
 
-  '@atlaskit/tokens@20.15.0(react@19.2.7)':
+  '@atlaskit/tokens@20.15.0(react@19.3.1)':
     dependencies:
-      '@atlaskit/ds-lib': 9.0.0(react@19.2.7)
-      '@atlaskit/platform-feature-flags': 2.2.2(react@19.2.7)
-      '@atlaskit/react-compiler-gating': 0.2.7(react@19.2.7)
+      '@atlaskit/ds-lib': 9.0.0(react@19.3.1)
+      '@atlaskit/platform-feature-flags': 2.2.2(react@19.3.1)
+      '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
       '@babel/runtime': 7.29.7
       '@babel/traverse': 7.29.7
       '@babel/types': 7.29.7
       bind-event-listener: 3.0.0
-      react: 19.2.7
+      react: 19.3.1
     transitivePeerDependencies:
       - supports-color
 
@@ -1873,10 +1873,10 @@ snapshots:
     dependencies:
       css-tree: 3.2.1
 
-  '@compiled/react@1.0.2(react@19.2.7)':
+  '@compiled/react@1.0.2(react@19.3.1)':
     dependencies:
       csstype: 3.2.3
-      react: 19.2.7
+      react: 19.3.1
 
   '@csstools/color-helpers@6.0.2': {}
 
@@ -1928,32 +1928,32 @@ snapshots:
       '@floating-ui/core': 1.8.0
       '@floating-ui/utils': 0.2.12
 
-  '@floating-ui/react-dom@2.1.8(react-dom@19.2.7(react@19.2.7))(react@19.2.7)':
+  '@floating-ui/react-dom@2.1.8(react-dom@19.2.7(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@floating-ui/dom': 1.7.6
-      react: 19.2.7
-      react-dom: 19.2.7(react@19.2.7)
+      react: 19.3.1
+      react-dom: 19.2.7(react@19.3.1)
 
-  '@floating-ui/react-dom@2.1.9(react-dom@19.2.7(react@19.2.7))(react@19.2.7)':
+  '@floating-ui/react-dom@2.1.9(react-dom@19.2.7(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@floating-ui/dom': 1.8.0
-      react: 19.2.7
-      react-dom: 19.2.7(react@19.2.7)
+      react: 19.3.1
+      react-dom: 19.2.7(react@19.3.1)
 
-  '@floating-ui/react@0.27.19(react-dom@19.2.7(react@19.2.7))(react@19.2.7)':
+  '@floating-ui/react@0.27.19(react-dom@19.2.7(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@floating-ui/react-dom': 2.1.8(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+      '@floating-ui/react-dom': 2.1.8(react-dom@19.2.7(react@19.3.1))(react@19.3.1)
       '@floating-ui/utils': 0.2.11
-      react: 19.2.7
-      react-dom: 19.2.7(react@19.2.7)
+      react: 19.3.1
+      react-dom: 19.2.7(react@19.3.1)
       tabbable: 6.4.0
 
-  '@floating-ui/react@0.27.20(react-dom@19.2.7(react@19.2.7))(react@19.2.7)':
+  '@floating-ui/react@0.27.20(react-dom@19.2.7(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@floating-ui/react-dom': 2.1.9(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+      '@floating-ui/react-dom': 2.1.9(react-dom@19.2.7(react@19.3.1))(react@19.3.1)
       '@floating-ui/utils': 0.2.12
-      react: 19.2.7
-      react-dom: 19.2.7(react@19.2.7)
+      react: 19.3.1
+      react-dom: 19.2.7(react@19.3.1)
       tabbable: 6.4.0
 
   '@floating-ui/utils@0.2.11': {}
@@ -2043,34 +2043,34 @@ snapshots:
       '@parcel/watcher-win32-x64': 2.6.0
     optional: true
 
-  '@primereact/core@11.2.4(react@19.2.7)':
+  '@primereact/core@11.2.4(react@19.3.1)':
     dependencies:
-      '@primereact/hooks': 11.2.4(react@19.2.7)
+      '@primereact/hooks': 11.2.4(react@19.3.1)
       '@primereact/types': 11.2.4(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)
       '@primeui/license-manager': 1.1.0
       '@primeuix/locale': 0.1.0
       '@primeuix/motion': 1.0.0
       '@primeuix/styled': 1.2.0
       '@primeuix/utils': 0.8.3
-      react: 19.2.7
+      react: 19.3.1
 
-  '@primereact/headless@11.2.4(@primeuix/motion@1.0.0)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)':
+  '@primereact/headless@11.2.4(@primeuix/motion@1.0.0)(react-dom@19.2.7(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@primereact/core': 11.2.4(react@19.2.7)
-      '@primereact/hooks': 11.2.4(react@19.2.7)
+      '@primereact/core': 11.2.4(react@19.3.1)
+      '@primereact/hooks': 11.2.4(react@19.3.1)
       '@primereact/types': 11.2.4(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)
       '@primeui/license-manager': 1.1.0
       '@primeuix/styled': 1.2.0
       '@primeuix/utils': 0.8.3
-      react: 19.2.7
-      react-dom: 19.2.7(react@19.2.7)
+      react: 19.3.1
+      react-dom: 19.2.7(react@19.3.1)
     transitivePeerDependencies:
       - '@primeuix/motion'
 
-  '@primereact/hooks@11.2.4(react@19.2.7)':
+  '@primereact/hooks@11.2.4(react@19.3.1)':
     dependencies:
       '@primeuix/utils': 0.8.3
-      react: 19.2.7
+      react: 19.3.1
 
   '@primereact/types@11.2.4(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)':
     dependencies:
@@ -2093,19 +2093,19 @@ snapshots:
 
   '@primeuix/utils@0.8.3': {}
 
-  '@react-hook/latest@1.0.3(react@19.2.7)':
+  '@react-hook/latest@1.0.3(react@19.3.1)':
     dependencies:
-      react: 19.2.7
+      react: 19.3.1
 
-  '@react-hook/passive-layout-effect@1.2.1(react@19.2.7)':
+  '@react-hook/passive-layout-effect@1.2.1(react@19.3.1)':
     dependencies:
-      react: 19.2.7
+      react: 19.3.1
 
-  '@react-hook/resize-observer@2.0.2(react@19.2.7)':
+  '@react-hook/resize-observer@2.0.2(react@19.3.1)':
     dependencies:
-      '@react-hook/latest': 1.0.3(react@19.2.7)
-      '@react-hook/passive-layout-effect': 1.2.1(react@19.2.7)
-      react: 19.2.7
+      '@react-hook/latest': 1.0.3(react@19.3.1)
+      '@react-hook/passive-layout-effect': 1.2.1(react@19.3.1)
+      react: 19.3.1
 
   '@rolldown/binding-android-arm-eabi@1.3.4':
     optional: true
@@ -2167,29 +2167,29 @@ snapshots:
     dependencies:
       '@statsig/client-core': 3.30.2
 
-  '@tanstack/react-store@0.11.4(@types/react@19.2.17)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)':
+  '@tanstack/react-store@0.11.4(@types/react@19.2.17)(react-dom@19.2.7(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@tanstack/store': 0.11.3
-      react: 19.2.7
-      react-dom: 19.2.7(react@19.2.7)
-      use-sync-external-store: 1.6.0(react@19.2.7)
+      react: 19.3.1
+      react-dom: 19.2.7(react@19.3.1)
+      use-sync-external-store: 1.6.0(react@19.3.1)
     optionalDependencies:
       '@types/react': 19.2.17
 
-  '@tanstack/react-table@9.3.1(@types/react@19.2.17)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)':
+  '@tanstack/react-table@9.3.1(@types/react@19.2.17)(react-dom@19.2.7(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@tanstack/react-store': 0.11.4(@types/react@19.2.17)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+      '@tanstack/react-store': 0.11.4(@types/react@19.2.17)(react-dom@19.2.7(react@19.3.1))(react@19.3.1)
       '@tanstack/table-core': 9.3.1
-      react: 19.2.7
+      react: 19.3.1
     transitivePeerDependencies:
       - '@types/react'
       - react-dom
 
-  '@tanstack/react-virtual@3.14.31(react-dom@19.2.7(react@19.2.7))(react@19.2.7)':
+  '@tanstack/react-virtual@3.14.31(react-dom@19.2.7(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@tanstack/virtual-core': 3.19.16
-      react: 19.2.7
-      react-dom: 19.2.7(react@19.2.7)
+      react: 19.3.1
+      react-dom: 19.2.7(react@19.3.1)
 
   '@tanstack/store@0.11.3': {}
 
@@ -3081,15 +3081,15 @@ snapshots:
 
   primeicons@8.1.0: {}
 
-  primereact@11.2.4(@primeuix/motion@1.0.0)(react-dom@19.2.7(react@19.2.7))(react@19.2.7):
+  primereact@11.2.4(@primeuix/motion@1.0.0)(react-dom@19.2.7(react@19.3.1))(react@19.3.1):
     dependencies:
-      '@primereact/core': 11.2.4(react@19.2.7)
-      '@primereact/headless': 11.2.4(@primeuix/motion@1.0.0)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+      '@primereact/core': 11.2.4(react@19.3.1)
+      '@primereact/headless': 11.2.4(@primeuix/motion@1.0.0)(react-dom@19.2.7(react@19.3.1))(react@19.3.1)
       '@primereact/types': 11.2.4(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)
       '@primeuix/styled': 1.2.0
       '@primeuix/utils': 0.8.3
-      react: 19.2.7
-      react-dom: 19.2.7(react@19.2.7)
+      react: 19.3.1
+      react-dom: 19.2.7(react@19.3.1)
     transitivePeerDependencies:
       - '@primeuix/motion'
 
@@ -3116,56 +3116,56 @@ snapshots:
 
   raf-schd@4.0.3: {}
 
-  react-circular-progressbar@2.2.0(react@19.2.7):
+  react-circular-progressbar@2.2.0(react@19.3.1):
     dependencies:
-      react: 19.2.7
+      react: 19.3.1
 
-  react-datepicker@9.1.0(react-dom@19.2.7(react@19.2.7))(react@19.2.7):
+  react-datepicker@9.1.0(react-dom@19.2.7(react@19.3.1))(react@19.3.1):
     dependencies:
-      '@floating-ui/react': 0.27.19(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+      '@floating-ui/react': 0.27.19(react-dom@19.2.7(react@19.3.1))(react@19.3.1)
       clsx: 2.1.1
       date-fns: 4.4.0
-      react: 19.2.7
-      react-dom: 19.2.7(react@19.2.7)
+      react: 19.3.1
+      react-dom: 19.2.7(react@19.3.1)
 
-  react-dom@19.2.7(react@19.2.7):
+  react-dom@19.2.7(react@19.3.1):
     dependencies:
-      react: 19.2.7
+      react: 19.3.1
       scheduler: 0.27.0
 
-  react-draggable@4.6.0(react-dom@19.2.7(react@19.2.7))(react@19.2.7):
+  react-draggable@4.6.0(react-dom@19.2.7(react@19.3.1))(react@19.3.1):
     dependencies:
       clsx: 2.1.1
       prop-types: 15.8.1
-      react: 19.2.7
-      react-dom: 19.2.7(react@19.2.7)
+      react: 19.3.1
+      react-dom: 19.2.7(react@19.3.1)
 
-  react-draggable@4.7.2(react-dom@19.2.7(react@19.2.7))(react@19.2.7):
+  react-draggable@4.7.2(react-dom@19.2.7(react@19.3.1))(react@19.3.1):
     dependencies:
       clsx: 2.1.1
       prop-types: 15.8.1
-      react: 19.2.7
-      react-dom: 19.2.7(react@19.2.7)
+      react: 19.3.1
+      react-dom: 19.2.7(react@19.3.1)
 
-  react-grid-layout@2.3.0(react-dom@19.2.7(react@19.2.7))(react@19.2.7):
+  react-grid-layout@2.3.0(react-dom@19.2.7(react@19.3.1))(react@19.3.1):
     dependencies:
       clsx: 2.1.1
       fast-equals: 4.0.3
       prop-types: 15.8.1
-      react: 19.2.7
-      react-dom: 19.2.7(react@19.2.7)
-      react-draggable: 4.7.2(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
-      react-resizable: 3.2.0(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+      react: 19.3.1
+      react-dom: 19.2.7(react@19.3.1)
+      react-draggable: 4.7.2(react-dom@19.2.7(react@19.3.1))(react@19.3.1)
+      react-resizable: 3.2.0(react-dom@19.2.7(react@19.3.1))(react@19.3.1)
       resize-observer-polyfill: 1.5.1
 
-  react-hotkeys-hook@5.4.0(react-dom@19.2.7(react@19.2.7))(react@19.2.7):
+  react-hotkeys-hook@5.4.0(react-dom@19.2.7(react@19.3.1))(react@19.3.1):
     dependencies:
-      react: 19.2.7
-      react-dom: 19.2.7(react@19.2.7)
+      react: 19.3.1
+      react-dom: 19.2.7(react@19.3.1)
 
   react-is@16.13.1: {}
 
-  react-markdown@10.1.0(@types/react@19.2.17)(react@19.2.7):
+  react-markdown@10.1.0(@types/react@19.2.17)(react@19.3.1):
     dependencies:
       '@types/hast': 3.0.4
       '@types/mdast': 4.0.4
@@ -3174,7 +3174,7 @@ snapshots:
       hast-util-to-jsx-runtime: 2.3.6
       html-url-attributes: 3.0.1
       mdast-util-to-hast: 13.2.1
-      react: 19.2.7
+      react: 19.3.1
       remark-parse: 11.0.0
       remark-rehype: 11.1.2
       unified: 11.0.5
@@ -3183,26 +3183,26 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  react-resizable@3.2.0(react-dom@19.2.7(react@19.2.7))(react@19.2.7):
+  react-resizable@3.2.0(react-dom@19.2.7(react@19.3.1))(react@19.3.1):
     dependencies:
       prop-types: 15.8.1
-      react: 19.2.7
-      react-dom: 19.2.7(react@19.2.7)
-      react-draggable: 4.7.2(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+      react: 19.3.1
+      react-dom: 19.2.7(react@19.3.1)
+      react-draggable: 4.7.2(react-dom@19.2.7(react@19.3.1))(react@19.3.1)
 
-  react-resizable@4.0.2(react-dom@19.2.7(react@19.2.7))(react@19.2.7):
+  react-resizable@4.0.2(react-dom@19.2.7(react@19.3.1))(react@19.3.1):
     dependencies:
       prop-types: 15.8.1
-      react: 19.2.7
-      react-dom: 19.2.7(react@19.2.7)
-      react-draggable: 4.6.0(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+      react: 19.3.1
+      react-dom: 19.2.7(react@19.3.1)
+      react-draggable: 4.6.0(react-dom@19.2.7(react@19.3.1))(react@19.3.1)
 
-  react-virtuoso@4.18.24(react-dom@19.2.7(react@19.2.7))(react@19.2.7):
+  react-virtuoso@4.18.24(react-dom@19.2.7(react@19.3.1))(react@19.3.1):
     dependencies:
-      react: 19.2.7
-      react-dom: 19.2.7(react@19.2.7)
+      react: 19.3.1
+      react-dom: 19.2.7(react@19.3.1)
 
-  react@19.2.7: {}
+  react@19.3.1: {}
 
   readdirp@5.1.1: {}
 
@@ -3325,15 +3325,15 @@ snapshots:
     dependencies:
       inline-style-parser: 0.2.7
 
-  styled-components@6.7.0(react-dom@19.2.7(react@19.2.7))(react@19.2.7):
+  styled-components@6.7.0(react-dom@19.2.7(react@19.3.1))(react@19.3.1):
     dependencies:
       '@emotion/is-prop-valid': 1.4.0
       '@types/stylis': 4.2.7
       csstype: 3.2.3
-      react: 19.2.7
+      react: 19.3.1
       stylis: 4.3.6
     optionalDependencies:
-      react-dom: 19.2.7(react@19.2.7)
+      react-dom: 19.2.7(react@19.3.1)
 
   stylis@4.3.6: {}
 
@@ -3434,9 +3434,9 @@ snapshots:
       unist-util-is: 6.0.1
       unist-util-visit-parents: 6.0.2
 
-  use-sync-external-store@1.6.0(react@19.2.7):
+  use-sync-external-store@1.6.0(react@19.3.1):
     dependencies:
-      react: 19.2.7
+      react: 19.3.1
 
   vfile-location@5.0.3:
     dependencies:
