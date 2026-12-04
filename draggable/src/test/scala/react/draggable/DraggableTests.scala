@@ -17,7 +17,7 @@ class DraggableTests extends FunSuite {
     val draggable = Draggable(Draggable.props(), <.div("Abc"))
     ReactTestUtils.withRenderedSync(draggable) { m =>
       val html =
-        """<div class="react-draggable" style="transform: translate(0px,0px);">Abc</div>""".stripMargin
+        """<div class="react-draggable" style="transform: translate(0px);">Abc</div>""".stripMargin
           .replaceAll("[\n\r]", "")
       m.outerHTML.assert(html)
     }
@@ -31,7 +31,7 @@ class DraggableTests extends FunSuite {
       Draggable(Draggable.props(allowAnyClick = true), <.div("Abc"))
     ReactTestUtils.withRenderedSync(draggable) { m =>
       val html =
-        """<div class="react-draggable" style="transform: translate(0px,0px);">Abc</div>""".stripMargin
+        """<div class="react-draggable" style="transform: translate(0px);">Abc</div>""".stripMargin
           .replaceAll("[\n\r]", "")
       m.outerHTML.assert(html)
     }
@@ -42,7 +42,7 @@ class DraggableTests extends FunSuite {
     val draggable = Draggable(Draggable.props(axis = Axis.X), <.div("Abc"))
     ReactTestUtils.withRenderedSync(draggable) { m =>
       val html =
-        """<div class="react-draggable" style="transform: translate(0px,0px);">Abc</div>""".stripMargin
+        """<div class="react-draggable" style="transform: translate(0px);">Abc</div>""".stripMargin
           .replaceAll("[\n\r]", "")
       m.outerHTML.assert(html)
     }
@@ -56,7 +56,7 @@ class DraggableTests extends FunSuite {
       Draggable(Draggable.props(bounds = FalseBounds), <.div("Abc"))
     ReactTestUtils.withRenderedSync(draggable) { m =>
       val html =
-        """<div class="react-draggable" style="transform: translate(0px,0px);">Abc</div>""".stripMargin
+        """<div class="react-draggable" style="transform: translate(0px);">Abc</div>""".stripMargin
           .replaceAll("[\n\r]", "")
       m.outerHTML.assert(html)
     }
@@ -67,7 +67,7 @@ class DraggableTests extends FunSuite {
       Draggable(Draggable.props(bounds = "bounds"), <.div("Abc"))
     ReactTestUtils.withRenderedSync(draggable) { m =>
       val html =
-        """<div class="react-draggable" style="transform: translate(0px,0px);">Abc</div>""".stripMargin
+        """<div class="react-draggable" style="transform: translate(0px);">Abc</div>""".stripMargin
           .replaceAll("[\n\r]", "")
       m.outerHTML.assert(html)
     }
@@ -78,7 +78,7 @@ class DraggableTests extends FunSuite {
       Draggable(Draggable.props(bounds = DraggableBounds(1, 2, 3, 4)), <.div("Abc"))
     ReactTestUtils.withRenderedSync(draggable) { m =>
       val html =
-        """<div class="react-draggable" style="transform: translate(0px,0px);">Abc</div>""".stripMargin
+        """<div class="react-draggable" style="transform: translate(0px);">Abc</div>""".stripMargin
           .replaceAll("[\n\r]", "")
       m.outerHTML.assert(html)
     }
@@ -93,7 +93,7 @@ class DraggableTests extends FunSuite {
       Draggable(Draggable.props(cancel = "cancel"), <.div("Abc"))
     ReactTestUtils.withRenderedSync(draggable) { m =>
       val html =
-        """<div class="react-draggable" style="transform: translate(0px,0px);">Abc</div>""".stripMargin
+        """<div class="react-draggable" style="transform: translate(0px);">Abc</div>""".stripMargin
           .replaceAll("[\n\r]", "")
       m.outerHTML.assert(html)
     }
@@ -108,7 +108,7 @@ class DraggableTests extends FunSuite {
       Draggable(Draggable.props(defaultClassName = "draggable"), <.div("Abc"))
     ReactTestUtils.withRenderedSync(draggable) { m =>
       val html =
-        """<div class="draggable" style="transform: translate(0px,0px);">Abc</div>""".stripMargin
+        """<div class="draggable" style="transform: translate(0px);">Abc</div>""".stripMargin
           .replaceAll("[\n\r]", "")
       m.outerHTML.assert(html)
     }
@@ -123,7 +123,7 @@ class DraggableTests extends FunSuite {
       Draggable(Draggable.props(defaultClassNameDragging = "draggable"), <.div("Abc"))
     ReactTestUtils.withRenderedSync(draggable) { m =>
       val html =
-        """<div class="react-draggable" style="transform: translate(0px,0px);">Abc</div>""".stripMargin
+        """<div class="react-draggable" style="transform: translate(0px);">Abc</div>""".stripMargin
           .replaceAll("[\n\r]", "")
       m.outerHTML.assert(html)
     }
@@ -138,7 +138,7 @@ class DraggableTests extends FunSuite {
       Draggable(Draggable.props(defaultClassNameDragged = "draggable"), <.div("Abc"))
     ReactTestUtils.withRenderedSync(draggable) { m =>
       val html =
-        """<div class="react-draggable" style="transform: translate(0px,0px);">Abc</div>""".stripMargin
+        """<div class="react-draggable" style="transform: translate(0px);">Abc</div>""".stripMargin
           .replaceAll("[\n\r]", "")
       m.outerHTML.assert(html)
     }
@@ -158,7 +158,7 @@ class DraggableTests extends FunSuite {
       Draggable(Draggable.props(defaultPosition = ControlPosition(1, 2)), <.div("Abc"))
     ReactTestUtils.withRenderedSync(draggable) { m =>
       val html =
-        """<div class="react-draggable" style="transform: translate(1px,2px);">Abc</div>""".stripMargin
+        """<div class="react-draggable" style="transform: translate(1px, 2px);">Abc</div>""".stripMargin
           .replaceAll("[\n\r]", "")
       m.outerHTML.assert(html)
     }
@@ -170,7 +170,7 @@ class DraggableTests extends FunSuite {
     val draggable = Draggable(Draggable.props(disabled = true), <.div("Abc"))
     ReactTestUtils.withRenderedSync(draggable) { m =>
       val html =
-        """<div class="react-draggable" style="transform: translate(0px,0px);">Abc</div>""".stripMargin
+        """<div class="react-draggable" style="transform: translate(0px);">Abc</div>""".stripMargin
           .replaceAll("[\n\r]", "")
       m.outerHTML.assert(html)
     }
@@ -182,7 +182,7 @@ class DraggableTests extends FunSuite {
       Draggable(Draggable.props(grid = Grid(1, 2)), <.div("Abc"))
     ReactTestUtils.withRenderedSync(draggable) { m =>
       val html =
-        """<div class="react-draggable" style="transform: translate(0px,0px);">Abc</div>""".stripMargin
+        """<div class="react-draggable" style="transform: translate(0px);">Abc</div>""".stripMargin
           .replaceAll("[\n\r]", "")
       m.outerHTML.assert(html)
     }
@@ -195,7 +195,7 @@ class DraggableTests extends FunSuite {
       Draggable(Draggable.props(handle = "handle"), <.div("Abc"))
     ReactTestUtils.withRenderedSync(draggable) { m =>
       val html =
-        """<div class="react-draggable" style="transform: translate(0px,0px);">Abc</div>""".stripMargin
+        """<div class="react-draggable" style="transform: translate(0px);">Abc</div>""".stripMargin
           .replaceAll("[\n\r]", "")
       m.outerHTML.assert(html)
     }
@@ -224,7 +224,7 @@ class DraggableTests extends FunSuite {
       Draggable(Draggable.props(position = ControlPosition(1, 2)), <.div("Abc"))
     ReactTestUtils.withRenderedSync(draggable) { m =>
       val html =
-        """<div class="react-draggable" style="transform: translate(1px,2px);">Abc</div>""".stripMargin
+        """<div class="react-draggable" style="transform: translate(1px, 2px);">Abc</div>""".stripMargin
           .replaceAll("[\n\r]", "")
       m.outerHTML.assert(html)
     }
@@ -239,7 +239,7 @@ class DraggableTests extends FunSuite {
       )
     ReactTestUtils.withRenderedSync(draggable) { m =>
       val html =
-        """<div class="react-draggable" style="transform: translate(10%, 20%)translate(0px,0px);">Abc</div>""".stripMargin
+        """<div class="react-draggable" style="transform: translate(10%, 20%) translate(0px);">Abc</div>""".stripMargin
           .replaceAll("[\n\r]", "")
       m.outerHTML.assert(html)
     }

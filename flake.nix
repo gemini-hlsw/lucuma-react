@@ -18,6 +18,7 @@
           imports = [ typelevel-nix.typelevelShell ];
           packages = [
             pkgs.vscode-langservers-extracted
+            pkgs.github-cli
           ];
           typelevelShell = {
             nodejs.enable = true;
