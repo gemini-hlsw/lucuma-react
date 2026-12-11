@@ -38,6 +38,6 @@
     "sass": "^1.108.2",
     "styled-components": "^6.7.0",
     "typescript": "^7.0.2",
-    "vite": "^8.4.1"
+    "vite": "^8.4.2"
   }
 }
