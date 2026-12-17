@@ -34,7 +34,7 @@ val http4sV          = "0.23.39"
 val kittensV         = "3.5.0"
 val lucumaTypedV     = "0.14.0"
 val munitScalacheckV = "1.3.1"
-val munitV           = "1.3.6"
+val munitV           = "1.3.7"
 val scalaJsDomV      = "2.8.1"
 val scalaJsReactV    = "4.1.0"
 
