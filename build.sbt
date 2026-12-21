@@ -1,6 +1,6 @@
 import org.scalajs.linker.interface.ModuleSplitStyle
 
-ThisBuild / tlBaseVersion       := "0.110"
+ThisBuild / tlBaseVersion       := "0.111"
 ThisBuild / tlCiReleaseBranches := Seq("main")
 ThisBuild / githubWorkflowTargetBranches += "!dependabot/**"
 ThisBuild / scalacOptions ++= Seq(
@@ -14,7 +14,7 @@ ThisBuild / githubWorkflowBuildPreamble ++= Seq(
     name = Some("Setup pnpm")
   ),
   WorkflowStep.Use(
-    UseRef.Public("actions", "setup-node", "v6"),
+    UseRef.Public("actions", "setup-node", "v7"),
     name = Some("Setup Node"),
     params = Map("node-version" -> "26", "cache" -> "pnpm")
   ),
@@ -37,8 +37,6 @@ val munitScalacheckV = "1.3.1"
 val munitV           = "1.3.7"
 val scalaJsDomV      = "2.8.1"
 val scalaJsReactV    = "4.1.0"
-
-ThisBuild / crossScalaVersions := Seq("3.9.0")
 
 lazy val facadeSettings = Seq(
   libraryDependencies ++= Seq(
