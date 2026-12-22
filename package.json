@@ -30,7 +30,7 @@
     "react-grid-layout": "^2.4.0",
     "react-hotkeys-hook": "5.4.0",
     "react-markdown": "10.1.0",
-    "react-resizable": "^4.0.2",
+    "react-resizable": "^5.0.0",
     "react-virtuoso": "^4.18.26",
     "rehype-katex": "^7.0.1",
     "remark-gfm": "^4.0.1",
