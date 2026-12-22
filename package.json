@@ -27,7 +27,7 @@
     "react-datepicker": "^9.1.0",
     "react-dom": "^19.3.1",
     "react-draggable": "^5.0.0",
-    "react-grid-layout": "^2.4.0",
+    "react-grid-layout": "^3.1.0",
     "react-hotkeys-hook": "5.4.0",
     "react-markdown": "10.1.0",
     "react-resizable": "^5.0.0",
