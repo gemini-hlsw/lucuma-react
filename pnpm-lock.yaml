@@ -69,8 +69,8 @@ importers:
         specifier: ^8.0.2
         version: 8.1.0
       primereact:
-        specifier: ^11.2.4
-        version: 11.2.4(@primeuix/motion@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^11.2.5
+        version: 11.2.5(@primeuix/motion@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -383,24 +383,24 @@ packages:
     resolution: {integrity: sha512-7FNeNl8NCE7aINx7WXiKQrPYZWC/hvrTsmk6zmxbI7LTXE7hVek/n8AfVgpe2y82zl3w0HvCHN0bVKMBoJcC0w==}
     engines: {node: '>= 10.0.0'}
 
-  '@primereact/core@11.2.4':
-    resolution: {integrity: sha512-t2QYy/QbT1FdPHj3S0HMIQhtRSL0N4Oao7F1oljQYsn7O1qZ3d+ayYGnbkFg1yAa6COOhESh1lX+ddPSgLj68w==}
+  '@primereact/core@11.2.5':
+    resolution: {integrity: sha512-POiCVhxr5g8EVOlZcuqv+KGTy92XNGXqOQ6/o+R5UXRWLcgvIu+ThYIz/i4xEi2plSE4QqX0NZ5tzeduLUHbpQ==}
     peerDependencies:
       react: '>=19.0.0'
 
-  '@primereact/headless@11.2.4':
-    resolution: {integrity: sha512-mru8T0Vlxoo87dMwSSeXTa8RfoZ7H1YjscksmWYR8klH8UNGRPW8VLw8Qx8+PK3rr5T/DVRLYpZat4WJKZCwvw==}
+  '@primereact/headless@11.2.5':
+    resolution: {integrity: sha512-xWx0Bpcd877hMKUrYW7X9uGZ//hVPJsy04gtsM4vy8+//r89+9Y72boxwzDRVBLo4UsiYhQVblJd/gA5PQTHiQ==}
     peerDependencies:
       react: '>=19.0.0'
       react-dom: '>=19.0.0'
 
-  '@primereact/hooks@11.2.4':
-    resolution: {integrity: sha512-bFj+FDmI7pZVdkQ1QdGfzewqqilDFDbTWwrb28gK8wC5KjS6u5Bso9MSZB0sGCR0YEGbfXj2rvNCBXkxAxdneg==}
+  '@primereact/hooks@11.2.5':
+    resolution: {integrity: sha512-m2pK8JABFstru9lDCwpMV7irAefmqpjO2TdtAWdwEONCqLlXW09Mrs1g4wrFmyyoMYXYdMSZEKNLEbEKHidW+Q==}
     peerDependencies:
       react: '>=19.0.0'
 
-  '@primereact/types@11.2.4':
-    resolution: {integrity: sha512-pj4dcEWQ/fzeQ5WgXPQd8+lngWLBQDkbAhngz+bKXPzW6u+ttcuPWIR+rH70s8lyE42joWcqLEntO6hD/d22rQ==}
+  '@primereact/types@11.2.5':
+    resolution: {integrity: sha512-xaJ153wRzk7eod3SoCc/YOWUusickk2D8Mz5m3divQ6ZkkARrITV8c8UFFBLtOkW+QPKvCMcckKnWl9dI/THpw==}
     peerDependencies:
       '@primeuix/motion': ^1.0.0
       '@primeuix/styled': ^1.2.0
@@ -1317,8 +1317,8 @@ packages:
   primeicons@8.1.0:
     resolution: {integrity: sha512-IzkmsF957XVhx8wWabeCJ8fzzKQY+zLNrkOo7ta8fr03lC+E6A1EpcRpkP3Q0T/HLhaK9SR+Z4IMybZOT+19EA==}
 
-  primereact@11.2.4:
-    resolution: {integrity: sha512-HhFOhA8ebEWXuZvtVdOLcPuNGlqiF1yLL8b9y8i4gDLgIAwPVwS+3CgaLNuRE4L9ehBWWL6dPHWDVEX4MuMsWQ==}
+  primereact@11.2.5:
+    resolution: {integrity: sha512-AEnlmlXyR2CHWzN1E+zmBx+Ni5ZxxcuapP3VhE9lNMORuVVbWA7J5k7WOwGcWKWbPshhlUft+RhkZlbsWw9enQ==}
     peerDependencies:
       react: '>=19.0.0'
       react-dom: '>=19.0.0'
@@ -1920,10 +1920,10 @@ snapshots:
       '@parcel/watcher-win32-x64': 2.6.0
     optional: true
 
-  '@primereact/core@11.2.4(react@19.3.1)':
+  '@primereact/core@11.2.5(react@19.3.1)':
     dependencies:
-      '@primereact/hooks': 11.2.4(react@19.3.1)
-      '@primereact/types': 11.2.4(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)
+      '@primereact/hooks': 11.2.5(react@19.3.1)
+      '@primereact/types': 11.2.5(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)
       '@primeui/license-manager': 1.1.0
       '@primeuix/locale': 0.1.0
       '@primeuix/motion': 1.0.0
@@ -1931,11 +1931,11 @@ snapshots:
       '@primeuix/utils': 0.8.3
       react: 19.3.1
 
-  '@primereact/headless@11.2.4(@primeuix/motion@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@primereact/headless@11.2.5(@primeuix/motion@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@primereact/core': 11.2.4(react@19.3.1)
-      '@primereact/hooks': 11.2.4(react@19.3.1)
-      '@primereact/types': 11.2.4(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)
+      '@primereact/core': 11.2.5(react@19.3.1)
+      '@primereact/hooks': 11.2.5(react@19.3.1)
+      '@primereact/types': 11.2.5(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)
       '@primeui/license-manager': 1.1.0
       '@primeuix/styled': 1.2.0
       '@primeuix/utils': 0.8.3
@@ -1944,12 +1944,12 @@ snapshots:
     transitivePeerDependencies:
       - '@primeuix/motion'
 
-  '@primereact/hooks@11.2.4(react@19.3.1)':
+  '@primereact/hooks@11.2.5(react@19.3.1)':
     dependencies:
       '@primeuix/utils': 0.8.3
       react: 19.3.1
 
-  '@primereact/types@11.2.4(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)':
+  '@primereact/types@11.2.5(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)':
     dependencies:
       '@primeuix/motion': 1.0.0
       '@primeuix/styled': 1.2.0
@@ -2956,11 +2956,11 @@ snapshots:
 
   primeicons@8.1.0: {}
 
-  primereact@11.2.4(@primeuix/motion@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  primereact@11.2.5(@primeuix/motion@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
-      '@primereact/core': 11.2.4(react@19.3.1)
-      '@primereact/headless': 11.2.4(@primeuix/motion@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@primereact/types': 11.2.4(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)
+      '@primereact/core': 11.2.5(react@19.3.1)
+      '@primereact/headless': 11.2.5(@primeuix/motion@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@primereact/types': 11.2.5(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)
       '@primeuix/styled': 1.2.0
       '@primeuix/utils': 0.8.3
       react: 19.3.1
