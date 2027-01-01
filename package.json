@@ -21,7 +21,7 @@
     "jsdom": "31.3.0",
     "less": "^4.9.1",
     "primeicons": "^8.0.2",
-    "primereact": "^11.2.4",
+    "primereact": "^11.2.5",
     "react": "^19.3.1",
     "react-circular-progressbar": "^2.2.0",
     "react-datepicker": "^9.1.0",
