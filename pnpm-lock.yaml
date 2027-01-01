@@ -12,8 +12,8 @@ importers:
         specifier: 4.0.1
         version: 4.0.1
       '@atlaskit/pragmatic-drag-and-drop-auto-scroll':
-        specifier: 3.2.2
-        version: 3.2.2
+        specifier: 3.2.3
+        version: 3.2.3
       '@atlaskit/pragmatic-drag-and-drop-hitbox':
         specifier: 3.0.0
         version: 3.0.0
@@ -144,8 +144,8 @@ packages:
   '@atlaskit/platform-feature-flags@2.2.2':
     resolution: {integrity: sha512-2vVqXpUH2qW2bAAetiT7eOT5gu3cvyg0RNRknTSASlN7hGD3zJc5lcc28GC7f9ayy2DdteRoG7teiSKrinU1jw==}
 
-  '@atlaskit/pragmatic-drag-and-drop-auto-scroll@3.2.2':
-    resolution: {integrity: sha512-kzj0O/AOtHinvRmaPVCTArJh+tUcKjqINVzq+8YgPQjWcOZnKlp1eL9aTG/OUMCOo6s7YFHwZNkF2Hp6OGenHg==}
+  '@atlaskit/pragmatic-drag-and-drop-auto-scroll@3.2.3':
+    resolution: {integrity: sha512-+vLRqqasJd0KF02rbi3bn6S02PHaXsYgoFE0Z7msrYAvaFrnRUWs6lvfcXpEp35SAx3tF25H1l7Jb0mSytgaOQ==}
 
   '@atlaskit/pragmatic-drag-and-drop-hitbox@3.0.0':
     resolution: {integrity: sha512-AGLp1ewjm07eRN2NL62awllSM19FrWVZMQYfZA/jugQlpaeoTr5ah2DE7zfiEt7yrg34htoKQVM+y6SGIQYs2A==}
@@ -1675,7 +1675,7 @@ snapshots:
     transitivePeerDependencies:
       - react
 
-  '@atlaskit/pragmatic-drag-and-drop-auto-scroll@3.2.2':
+  '@atlaskit/pragmatic-drag-and-drop-auto-scroll@3.2.3':
     dependencies:
       '@atlaskit/pragmatic-drag-and-drop': 4.0.1
       '@babel/runtime': 7.29.20
